@@ -1,0 +1,23 @@
+[
+  {
+    "template_id": "user-27-deleted-CTBABDOMEN",
+    "title": "[DELETED]",
+    "text": "[DELETED]",
+    "is_default_override": true,
+    "default_template_id": "CTBABDOMEN"
+  },
+  {
+    "template_id": "user-27-ct-hals-thorax-abdomen",
+    "title": "CT Hals, Thorax, Abdomen",
+    "text": "Hals:\nFalls Metall angegeben: Partiell eingeschränkte Beurteilbarkeit bei Aufhärtungsartefakten durch Zahnersatzmaterial.\n\n\nRegelrechte, symmetrische Darstellung der Halsweichteile ohne Nachweis einer umschriebenen Raumforderung. Keine zervikale Lymphadenopathie.\nNormal große Schilddrüse. Regelrechte Kontrastierung der Halsgefäße.\nFreie Belüftung der partiell miterfassten Nasennebenhöhlen.\n\nThorax:\nBeidseits regelrecht belüftete Lungenflügel, keine relevanten Belüftungsstörungen. Keine pneumonischen Infiltrate. Kein Pleuraerguss. Kein Pneumothorax.\nKeine malignomsuspekten intrapulmonalen Rundherde.\nNormgroßes Herz. Kein Perikarderguss.\nRegelrechte Darstellung der großen intrathorakalen Gefäße.\nKeine thorakale Lymphadenopathie.\n\nAbdomen:\nRegelrechte Darstellung der Leber ohne Nachweis fokaler Parenchymläsionen. Regelrechte Kontrastierung der venösen und portalvenösen Gefäße. Arterieller Normalversorgungstyp. Keine intra- oder extrahepatische Cholestase. Unauffällige Gallenblase.\nRegelrechte Darstellung der Milz, des Pancreas sowie der Nebennieren.\nRegelrechte Darstellung der Nieren, kein Harnstau. Harnblase unauffällig.\nRegelrechte Kontrastierung der Darmwände von Dünn- und Dickdarm. Keine Passagestörung.\nRegelrechte Darstellung der Organe im kleinen Becken.\nKeine freie intraabdominale Flüssigkeit. Keine freie Luft. Keine abdominelle Lymphadenopathie.\nSoweit in der aktuellen Phase abgrenzbar regelrechte Kontrastierung der abgebildeten Gefäßabschnitte.\n\nSkelett:\nALtersentsprechend unauffällige Darstellung des Achsenskeletts. Keine malingomsuspekten ossären Läsionen. Keine Frakturen.",
+    "is_default_override": false,
+    "default_template_id": null
+  },
+  {
+    "template_id": "user-27-ct-felsenbein",
+    "title": "CT Felsenbein",
+    "text": "Regelrecht pneumatisierte Felsenbeine beidseits.Unauffällige Anlage und Darstellung der Schnecke sowie der Gehörknöchelchen beidseits. Normal pneumatisiertes Cavum tympani mit allseits glatten Konturen und unauffällig abgrenzbaren Gehörknöchelchen. Frei durchgängige, glatt begrenzte äußere Gehörgänge beidseits. \nGute knöcherne Deckung der Bogengänge. Keine Bogengangdehiszenz. \nKein Nachweis eines raumfordernden Prozesses. Regelhafte Pneumatisation der Mastoidzellen. Unauffällige mitabgebildete Nasennebenhöhlen. \n ",
+    "is_default_override": false,
+    "default_template_id": null
+  }
+]

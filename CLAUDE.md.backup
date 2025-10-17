@@ -1,0 +1,127 @@
+# CLAUDE.md
+
+This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+
+## Project Overview
+
+This is a full-stack medical report generation application with a React frontend and FastAPI backend. The application allows users to create AI-powered medical reports using OpenAI/Azure OpenAI, manage templates, and export reports as PDFs.
+
+## Development Commands
+
+### Backend (FastAPI)
+```bash
+# Navigate to backend directory
+cd backend
+
+# Create and activate virtual environment
+python -m venv venv
+source venv/bin/activate  # On Windows: venv\Scripts\activate
+
+# Install dependencies
+pip install -r requirements.txt
+
+# Run development server
+uvicorn app.main:app --reload
+
+# Run the backend directly
+python run.py
+```
+
+### Frontend (React + Vite)
+```bash
+# Navigate to frontend directory
+cd frontend
+
+# Install dependencies
+npm install
+
+# Run development server
+npm run dev
+
+# Build for production
+npm run build
+
+# Run linting
+npm run lint
+
+# Preview production build
+npm run preview
+```
+
+## Architecture
+
+### Backend Structure
+- **FastAPI Application**: Main app in `backend/app/main.py`
+- **Database Models**: SQLAlchemy models in `backend/app/models/`
+  - `User`: User authentication and profiles
+  - `Report`: Generated medical reports with templates
+  - `UserTemplate`: Custom user templates
+- **API Routers**: Organized in `backend/app/routers/`
+  - `auth.py`: Authentication endpoints
+  - `reports.py`: Report CRUD operations
+  - `templates.py`: Template management
+  - `user_templates.py`: User-specific templates
+  - `custom_prompt.py`: Custom prompt handling
+- **Services**: Business logic in `backend/app/services/`
+  - `openai_service.py`: AI integration (OpenAI/Azure)
+  - `pdf_service.py`: PDF generation with ReportLab
+  - `word_count_service.py`: Word counting utilities
+- **Database**: MySQL with SQLAlchemy ORM
+- **Configuration**: Environment-based settings in `backend/app/core/config.py`
+
+### Frontend Structure
+- **React Router**: Multi-page navigation
+- **Authentication**: JWT-based auth with protected routes
+- **Context API**: Template management via `TemplateContext`
+- **UI Components**: Reusable components in `src/components/`
+- **Pages**: Route-specific pages in `src/pages/`
+- **Styling**: Tailwind CSS for responsive design
+- **State Management**: React hooks and context for global state
+
+### Key Features
+- **AI Integration**: Supports both OpenAI and Azure OpenAI APIs
+- **Template System**: Standard and custom user templates
+- **PDF Export**: Server-side PDF generation with ReportLab
+- **Word Count Tracking**: Metrics and analytics for reports
+- **User Management**: Registration, login, and profile management
+- **Responsive Design**: Mobile-friendly interface
+
+## Database
+
+The application uses MySQL with automatic table creation and migration scripts. Database migrations are handled by Python scripts in the backend root directory:
+- `migration_add_template_columns.py`
+- `migration_add_override_columns.py`
+- `migration_add_custom_prompt_column.py`
+
+## Environment Configuration
+
+### Backend (.env)
+Required environment variables:
+- `SECRET_KEY`: JWT secret key
+- `SQLALCHEMY_DATABASE_URI`: MySQL connection string
+- `OPENAI_API_KEY`: OpenAI API key
+- `AZURE_OPENAI_API_KEY`: Azure OpenAI key (optional)
+- `AZURE_OPENAI_ENDPOINT`: Azure endpoint (optional)
+- `CORS_ORIGINS`: Comma-separated allowed origins
+
+### AI Provider Configuration
+The application supports both OpenAI and Azure OpenAI. Set `AI_PROVIDER` to "openai" or "azure" in settings.
+
+## API Endpoints
+
+Key API routes:
+- `POST /auth/register`: User registration
+- `POST /auth/login`: User login
+- `GET /reports/`: List user reports
+- `POST /reports/`: Create new report
+- `GET /reports/{id}/pdf`: Download report as PDF
+- `GET /templates/`: List available templates
+- `POST /user-templates/`: Create custom template
+
+## Development Notes
+
+- The application automatically runs database migrations on startup
+- CORS is configured for common development ports (5173, 3000, 8000)
+- The frontend uses Vite for fast development and hot reloading
+- PDF generation includes report metadata and formatted content
+- Template system supports both standard and user-customized templates
